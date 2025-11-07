@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Service - MNS Car Care</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>MNS Car Care</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="booking-section">
+    <h2>🧾 Book Your Service</h2>
+    <p>Schedule your next car service easily with our online booking form.</p>
+
+    <form class="booking-form" action="http://127.0.0.1:5000/send_email" method="POST">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+      <label for="mobile">Mobile No:</label>
+      <input type="text" id="mobile" name="mobile" placeholder="Enter your mobile number" required>
+
+      <label for="service">Service Type:</label>
+      <select id="service" name="service" required>
+        <option value="">-- Select Service --</option>
+        <option value="Oil Change">🛢️ Oil Change</option>
+        <option value="Engine Repair">🔧 Engine Repair</option>
+        <option value="Tire Alignment">🚗 Tire Alignment</option>
+        <option value="Car Wash">🧼 Car Wash</option>
+        <option value="Full Service">🧰 Full Service</option>
+        <option value="Denting & Painting">🎨 Denting & Painting</option>
+        <option value="Car AC Repair">❄️ Car A/C Repair</option>
+        <option value="Teflon Coating">✨ Teflon Coating</option>
+      </select>
+
+      <label for="date">Preferred Date:</label>
+      <input type="date" id="date" name="date" required>
+
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 MNS Car Care. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
